@@ -1,0 +1,14 @@
+#To Train Models
+tensorflow
+#Package to implement Tensor flow
+keras
+#Pandas & Numpy is used to visualize the dataset [To label images]
+pandas
+numpy
+#Used to run python code
+jupyter
+notebook
+#To visualize real time data
+tqdm
+opencv-contrib-python
+scikit-learn
